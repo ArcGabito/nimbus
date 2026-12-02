@@ -1,0 +1,2 @@
+*.razor linguist-language=Razor
+*.cshtml linguist-language=Razor

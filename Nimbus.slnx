@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/core/">
+    <Project Path="core/Nimbus.Domain/Nimbus.Domain.csproj" />
+    <Project Path="core/Nimbus.Application/Nimbus.Application.csproj" />
+    <Project Path="core/Nimbus.Infrastructure/Nimbus.Infrastructure.csproj" />
+    <Project Path="core/Nimbus.Web/Nimbus.Web.csproj" />
+  </Folder>
+
+  <Folder Name="/tests/">
+    <Project Path="tests/Nimbus.Domain.UnitTests/Nimbus.Domain.UnitTests.csproj" />
+    <Project Path="tests/Nimbus.Application.UnitTests/Nimbus.Application.UnitTests.csproj" />
+    <Project Path="tests/Nimbus.Infrastructure.IntegrationTests/Nimbus.Infrastructure.IntegrationTests.csproj" />
+    <Project Path="tests/Nimbus.ArchitectureTests/Nimbus.ArchitectureTests.csproj" />
+  </Folder>
+</Solution>
