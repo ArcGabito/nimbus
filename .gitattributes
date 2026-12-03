@@ -1,2 +1,2 @@
-*.razor linguist-language=Razor
-*.cshtml linguist-language=Razor
+*.razor linguist-language=HTML+Razor
+*.cshtml linguist-language=HTML+Razor
